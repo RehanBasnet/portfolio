@@ -1,7 +1,10 @@
+import developerImage from "../assets/developer-3d.png";
 
 function Hero() {
   return (
     <section className="hero" id="home">
+
+      {/* Left Side */}
       <div className="hero-content">
 
         <p className="hero-intro">
@@ -9,7 +12,7 @@ function Hero() {
         </p>
 
         <h1>
-         Crafting digital experiences 
+          Crafting digital experiences
           <br />
           <span>with creativity and precision.</span>
         </h1>
@@ -33,9 +36,17 @@ function Hero() {
             Let's Connect
           </a>
         </div>
-        
 
       </div>
+
+      {/* Right Side */}
+      <div className="hero-image">
+        <img
+          src={developerImage}
+          alt="3D illustration of a developer coding"
+        />
+      </div>
+
     </section>
   );
 }

@@ -7,7 +7,7 @@ function About() {
         <p>GET TO KNOW ME</p>
         <h2>About Me</h2>
       </div>
-
+      
       <div className="about-content">
 
         <div className="about-text">

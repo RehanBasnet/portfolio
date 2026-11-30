@@ -466,3 +466,26 @@
     font-size: 21px;
   }
 }
+.hero-image img {
+  width: 115%;
+  max-width: 720px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Responsive image */
+
+@media (max-width: 900px) {
+  .hero-image img {
+    width: 100%;
+    max-width: 550px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-image img {
+    width: 100%;
+    max-width: 100%;
+  }
+}
